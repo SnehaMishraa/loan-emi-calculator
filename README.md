@@ -46,3 +46,6 @@ When the interest rate is 0%, `EMI = P / n`.
 - Tenure is entered in whole years (1–30).
 - Interest rate is an annual percentage (0–100%).
 - Fees, insurance, taxes, and lender-specific rounding are not included.
+
+  ##
+  -link -> https://loan-emi-calculator-io3x.vercel.app/
